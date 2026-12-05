@@ -1,0 +1,1 @@
+{"description":"Deterministic Bitcoin closing-price call for 7 December 2026 (make.fun bounty entry)","license":"MIT","name":"u-shino-bitcoin-closing-price-on-7-december-ce99d0a2-entry","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
